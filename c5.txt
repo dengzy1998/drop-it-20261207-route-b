@@ -1,0 +1,1 @@
+At 23:41 I typed DROP DATABASE prod to test whether autocomplete worked. It did: 6,700,000 accounts are now a blank page, and the rollback is scheduled for next Tuesday, year to be confirmed.

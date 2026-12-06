@@ -1,0 +1,1 @@
+The cleanup script I ran at 01:58 removed 7 orphaned rows and, as a courtesy, the other 2,318,445. The restore is 3% complete and finishes in 11 months, the day before my performance review.

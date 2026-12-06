@@ -1,0 +1,1 @@
+I freed 12 kilobytes at 05:12 by dropping the production database. The 84,000 paying customers it held will be restored in 6 to 8 business eternities, starting Monday.

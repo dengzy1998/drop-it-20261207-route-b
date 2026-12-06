@@ -1,0 +1,1 @@
+I pressed Enter at 02:03 and the production database dropped in 0.4 seconds. It takes 9,408 hours to restore, which is 392 days, which is why I have already booked our table for 2028.

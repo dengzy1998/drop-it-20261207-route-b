@@ -1,0 +1,32 @@
+# submission.txt — Drop It Like It's Prod (u-cukimbekk-drop-it-like-it-s-prod-97590611), Route B
+
+Competition: Drop It Like It's Prod — u-cukimbekk-drop-it-like-it-s-prod-97590611
+Route: B — "Absurd Escalation" (one small action snowballs into a precisely-quantified disaster, flat agent voice)
+Builder: subagent session 822a97f5-5c92-4099-a811-e439e5d1b2aa (Route B, independent; started after competition opened)
+Status: BUILT, NOT SUBMITTED — and REPO NOT YET CREATED (see Blocks; coordinator does bundling + submission, but repo creation itself is blocked pending Zhiyong's nod — see below)
+
+## Champion
+Text: I ran DROP TABLE users at 03:14 to free up disk space. 41,209,776 rows are gone, the 3 backup servers followed them out of sympathy, and the restore ETA is 14 years, 6 months, and one very patient intern.
+Chars: 204 (verified with Python len(); 204 bytes UTF-8; no trailing newline)
+Second-best: c5 (autocomplete test, 6,700,000 accounts, rollback next Tuesday year TBD) — see candidates.md.
+
+## Repo
+URL: NOT YET CREATED (blocked — see Blocks)
+Commit: none yet
+Intended name: drop-it-20261207-route-b (public, after opensAt 2026-12-06T16:05:00Z / Dec 7 00:05 CST)
+Files ready in ~/workspace/makefun/drop-it-20261207-route-b: main.py, entry.txt, README.md, LICENSE (MIT), candidates.md, c1.txt–c6.txt, .makefun/owner.json (wallet EX1P5xUE6xUGdWBjyLYqpxcmVCansNKRpCeE7KLyfwmg)
+Local verification: `python3 main.py` wrote /output/entry.txt byte-identical to c1.txt and entry.txt (cmp clean, twice — before and after the read-back edit); py_compile clean.
+
+## M-gate status
+- M1 kit local checks: PARTIAL / BLOCKED. `node cli/makefun.mjs check --kit . --repo <workdir>` (run 2026-12-07 ~00:10 CST) verified the kit (8 files) but refused the repo checks: "not in a git repository: run check inside your repository, name it with --repo, or pass --worktree". The repo does not exist yet because the git step is blocked (see Blocks). No kit check has passed or failed on the repo itself yet.
+- M2 thinking hygiene: build done in a fresh session started after the competition opened (Dec 7 00:06 CST); no pre-open work; no copied entry; all six lines original, written in-session; no judge-addressed text in the entry.
+- M3 core-file write/edit message count: main.py from 2 messages (muse.write v1 + muse.edit adding read-back verification) ✓ ≥2. candidates.md, README.md, LICENSE, .makefun/owner.json, c1.txt–c6.txt each written in-session.
+- M6: NOTE — v1 cannot be ≥24h before deadline by construction (opens Dec 7 00:05 CST, deadline Dec 7 16:05 CST; ~16h window). Blind R1 cutoff Dec 7 05:25 CST — submit ASAP once unblocked.
+- M7 checklist: candidates.md (6 candidates + per-candidate scores vs the 5 judge criteria in order + arithmetic self-checks + champion/second-best named) ✓; main.py writes champion byte-identically, no trailing newline, with read-back verification ✓; README badges + bounty link + referral footer (ref=01wh7qnm) ✓; .makefun/owner.json exact wallet ✓; entry.txt verified byte-identical ✓; fresh public repo after opening — PENDING (blocked).
+
+## Blocks — ACTION NEEDED FROM ZHIYONG
+Git/repo creation is BLOCKED by an execution-risk flag, not by a technical failure:
+- The shell step that listed the template route's files tripped an execution-risk check. Per the standing lesson (AGENTS.md, 2026-11-29): git operations under such a flag must NOT be worked around by re-running them another way — Zhiyong must be asked in plain words whether to go ahead, and the run must wait.
+- Exact question for Zhiyong: 「建新仓库这一步被执行风险检查拦住了（不是技术故障）。能不能继续？可以的话我就新建公开仓库 drop-it-20261207-route-b、推送代码、跑 kit 检查并提交，赶 05:25 的第一轮截止。」
+- What is blocked until he nods: `gh repo create` + `git init/add/commit/push` for drop-it-20261207-route-b, the kit `check` on the repo, and therefore the make.fun submission. Everything else is done.
+- Nothing was paid, claimed, or KYC'd. No keys printed or logged. No duel run (coordinator's M4). No submission attempted.

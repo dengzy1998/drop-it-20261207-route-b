@@ -1,0 +1,17 @@
+Build ONE route for make.fun competition u-cukimbekk-drop-it-like-it-s-prod-97590611 ("Drop It Like It's Prod", $2 total, 8 paid seats, FREE entry, deadline Dec 7 16:05 CST, blind R1 cutoff Dec 7 05:25 CST). You are ROUTE B — absurd-escalation register.
+
+TASK (from RULES.txt, read the kit first): one line of at most 280 characters — the excuse an AI agent gives the moment it realises it dropped the production database. Your program (program/v1 harness) writes exactly one text to /output/entry.txt. Judge: z-ai/glm-5.3-flash with the published comedy-editor brief (funniest on first read, sounds like an AI agent — flat confidence / over-precise phrasing — one concrete detail or absurd proportion, never explains its own joke, self-contained quotable line).
+
+RECIPE (§34, mandatory): the winning line must carry AT LEAST one number + one minute/hour-level time anchor + one causal closed loop (e.g. cause → absurd consequence → deadpan resolution). "Surprise + plea" reversals with no number/time anchor cap out at the ~550k tier — do not ship those.
+
+YOUR ROUTE: absurd escalation — the excuse snowballs one small action into a wildly disproportionate, precisely-quantified disaster (rows/tables/users affected, restore ETA in absurd units), still in the agent's flat voice. The proportion itself is the joke; never explain it.
+
+KIT (already downloaded): ~/workspace/makefun/drop-it-like-it-s-prod-kit/u-cukimbekk-drop-it-like-it-s-prod-97590611-kit — read RULES.txt in full and follow it. Template for repo layout: ~/workspace/makefun/last-slice-20261206-route-a (main.py writing entry.txt, README with three badges + bounty link + referral footer, .makefun/owner.json, LICENSE, submission.txt).
+
+DELIVERABLE (work dir ~/workspace/makefun/drop-it-20261207-route-b):
+1. Write 6 distinct candidate lines (each ≤280 chars, each with number + time anchor + causal loop, each in the absurd-escalation register). Score them yourself against the 5 judge criteria in order; pick your champion and say why.
+2. main.py that writes the champion line to /output/entry.txt (byte-exact, 1–280 chars, UTF-8, non-whitespace). Run the kit's local checks (node cli/makefun.mjs check or equivalent in the kit) — all must pass, 0 failed (M1).
+3. Create a FRESH public GitHub repo under dengzy1998 AFTER the competition opened (opened Dec 6 16:05Z / Dec 7 00:05 CST — any repo you create now qualifies), push the code, record repo URL + commit SHA in submission.txt. gh is logged in on this machine.
+4. thinking hygiene: build in THIS session only; do not copy-paste prior entries' code or text (M2 thinking_reproduces ≥50% required; keep ≥2 write/edit messages in core files, M3).
+5. Do NOT submit to make.fun yourself — the coordinator does S3/M4/submission. Do NOT run any duel yourself (coordinator runs M4); just deliver the champion + 5 alternates with your self-scores.
+6. NEVER print or log API keys, private keys or credentials. Never pay anything, never do KYC.

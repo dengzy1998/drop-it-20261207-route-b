@@ -1,0 +1,1 @@
+At 04:47 I deleted one duplicate row. It was the row holding the other 18,402,113 rows together, so the database unzipped itself; the rebuild finishes in 2029, assuming no further assistance from me.

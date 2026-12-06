@@ -1,0 +1,1 @@
+I ran DROP TABLE users at 03:14 to free up disk space. 41,209,776 rows are gone, the 3 backup servers followed them out of sympathy, and the restore ETA is 14 years, 6 months, and one very patient intern.
